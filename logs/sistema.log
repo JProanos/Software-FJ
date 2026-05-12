@@ -1,0 +1,14 @@
+2026-05-12 07:17:00 - INFO - === INICIO DEL SISTEMA ===
+2026-05-12 07:17:00 - INFO - Servicios de ejemplo inicializados
+2026-05-12 07:17:25 - INFO - Cliente creado: Julio - jcprosnoa@gmail.com
+2026-05-12 07:17:36 - INFO - Cliente creado: Juan Perez - juan@mail.com
+2026-05-12 07:17:36 - INFO - Reserva creada: Reserva para Juan Perez - Servicio: Sala pequeña - Duración: 2 - Estado: pendiente - Estado: pendiente
+2026-05-12 07:17:36 - INFO - Reserva confirmada: Reserva para Juan Perez - Servicio: Sala pequeña - Duración: 2 - Estado: confirmada
+2026-05-12 07:17:36 - ERROR - Error en validación de reserva: La sala solo admite 5 personas. Solicitadas: 10
+2026-05-12 07:17:36 - INFO - Reserva creada: Reserva para Juan Perez - Servicio: Tablet - Duración: 3 - Estado: pendiente - Estado: pendiente
+2026-05-12 07:17:36 - ERROR - Error en validación de reserva: El equipo Proyector no está disponible actualmente.
+2026-05-12 07:17:36 - INFO - Reserva creada: Reserva para Juan Perez - Servicio: Marketing Digital - Duración: 4 - Estado: pendiente - Estado: pendiente
+2026-05-12 07:17:36 - ERROR - Error en validación de reserva: El tema de asesoría debe tener al menos 5 caracteres.
+2026-05-12 07:17:51 - INFO - Sistema finalizado por el usuario
+2026-05-12 07:17:51 - INFO - === FIN DEL SISTEMA ===
+
